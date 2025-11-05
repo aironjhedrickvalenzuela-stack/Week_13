@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple JavaScript Input</title>
+</head>
+<body>
+  <h2>NAG KAON KANA LAB??</h2>
+
+  <input id="name" type="text" placeholder="Yes po baby or No po baby">
+  <button id="btn">OK</button>
+
+  <p id="result"></p>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", function() {
+      const input = document.getElementById("name").value.trim().toLowerCase();
+      const result = document.getElementById("result");
+
+      if (input === "yes po baby") {
+        result.textContent = "Yay! Good job, i love you bibi koh MWAAAAA😘😘😘";
+      } else if (input === "no po baby") {
+        result.textContent = "Kumain ka na please, */sinuntok yung pader👊💥";
+      } else {
+        result.textContent = "Wala naman yan sa choices bibi koh🥺🥺🥺";
+      }
+    });
+  </script>
+</body>
+</html>
